@@ -1,0 +1,6 @@
+{
+  "name": "急救批量自测助手",
+  "identifier": "com.jijiu.batchhelper",
+  "version": "1.0.0",
+  "out": "build"
+}

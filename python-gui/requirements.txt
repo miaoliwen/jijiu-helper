@@ -1,0 +1,6 @@
+# Python 简易版运行依赖
+requests>=2.28
+pycryptodome>=3.15
+
+# 打包 exe 时额外需要（可选）：
+# pyinstaller>=6.0

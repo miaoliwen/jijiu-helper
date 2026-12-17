@@ -1,0 +1,5 @@
+/build/
+/.mygo/
+/records/
+mygo_windows_*.syso
+*.exe

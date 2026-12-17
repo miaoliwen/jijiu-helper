@@ -1,0 +1,32 @@
+# 运行记录（含试卷内容与个人得分，绝不入库）
+records/
+python-gui/records/
+
+# MyGo 界面库源码（按 README 克隆，不入库）
+/mygo/
+
+# 构建产物
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+.mygo/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器 / 系统杂项
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 抓包、登录态、账号文件等敏感资料（即使误放也拦在门外）
+recon-jijiu/
+cookies.json
+*cookies*.txt
+accounts*.txt
